@@ -5,7 +5,7 @@
 #
 # printf "%s %s" "$root" "$home"
 
-disk_name='/dev/sda'
+disk_name='nvme0n1p2'
 total=$(df -h | grep $disk_name | awk '{printf "%s (%s used)", $4, $5}')
 
 printf "%s" "$total"
